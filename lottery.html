@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+    <style>
+ 
+  #btn{
+    display:flex;
+    align-text:center;
+    justify-content:center;
+    margin-left:350px;
+    height:60px;
+    width :250px;
+    background-color:black;
+    color:white;
+    font-size:30px;
+  }
+  #number{
+    margin-left:450px;
+  }
+  #prize{
+    display:flex;
+    align-text:center;
+    justify-content:center;
+    margin:200px;
+    font-size:200px
+  }
+  .box{
+    width:100px;
+    height:70px;
+    background-color:black;
+    color:white;
+    padding:10px;
+    padding-left:5px;
+    display:flex;
+    justify-content:center;
+    align-content:center;
+    flex-direction:row;
+    
+  }
+  #container{
+    display:flex;
+    justify-content:center;
+    align-content:center;
+    height:950px;
+    background-color:#FFE5B4;
+    gap:20px;
+    
+    flex-wrap:wrap;
+  }
+  .winningbox{
+    background-color:blue;
+    width:150px;
+    height:100px;
+    animation-name:move;
+    animation-duration:4s;
+    animation-iteration-count:10;
+    
+  }
+  .confusebox{
+    background-color:white;
+    width:150px;
+    height:100px;
+    animation-name:move;
+    animation-duration:4s;
+    animation-iteration-count:10;
+    color:black;
+    
+  }
+  
+    
+    
+  </style>
+</head>
+<body>
+  <div id="one">
+    <div id="container">
+  
+    </div>
+    <h1 id="number"></h1> 
+  <button id="btn">Draw a number</button>
+    <h2 id="prize"></h2> 
+    <h3 id="waiting" ></h3>
+    <script src="lot.js"></script>
+  </div>
+</body>
+</html>
